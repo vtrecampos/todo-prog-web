@@ -70,12 +70,12 @@ button:active {
 }
 
 .btn-add {
-  background: #000000;
+  background: #1e5f00;
   color: #fff;
 }
 
 .btn-add:hover {
-  background: #313131;
+  background: #3ab600;
 }
 
 .lista {
