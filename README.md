@@ -1,43 +1,37 @@
-# 📝 To-Do List - Programação Web
-
-Uma aplicação web simples e intuitiva para gerenciamento de tarefas (To-Do List), desenvolvida como projeto da disciplina de Programação Web.
-
-🔗 **Acesse o projeto online:** [https://todo-prog-web.vercel.app/](https://todo-prog-web.vercel.app/)
-
----
-
-## ✨ O que o projeto faz
-
-- **Adicionar tarefas:** Crie novas tarefas rapidamente para organizar o seu dia.
-- **Marcar como concluída:** Acompanhe o seu progresso marcando as atividades já finalizadas.
-- **Remover tarefas:** Exclua itens que não são mais necessários.
-- **Interface responsiva:** Adaptada para funcionar bem tanto no computador quanto no celular.
-
----
-
-## 🚀 Como rodar o projeto localmente
-
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com/vtrecampos/todo-prog-web.git
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd todo-prog-web
-   ```
-
-3. **Execute a aplicação:**
-   * **Se for um projeto HTML/CSS/JS puro:** Basta abrir o arquivo `index.html` diretamente no seu navegador (ou usar a extensão *Live Server* do VS Code).
-   * **Se utilizar Node.js (React, Vite, etc.):**
-     ```bash
-     npm install
-     npm run dev
-     ```
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- HTML5 / CSS3 / JavaScript *(ajuste caso tenha usado React, Tailwind, etc.)*
-- Hospedagem: [Vercel](https://vercel.com/)
+# 📝 Todo List
+ 
+Aplicação web de lista de tarefas feita para a disciplina de Programação Web. Você adiciona e exclui tarefas, e elas ficam salvas na nuvem (Back4App), então continuam lá quando você recarrega a página.
+ 
+🔗 **Site publicado:** https://todo-prog-web.vercel.app/
+ 
+## Tecnologias
+ 
+React 19 · Vite · Back4App (Parse REST API) · Vercel
+ 
+## Como rodar
+ 
+Pré-requisito: [Node.js](https://nodejs.org/) instalado.
+ 
+```bash
+git clone https://github.com/vtrecampos/todo-prog-web.git
+cd todo-prog-web
+npm install
+```
+ 
+Crie um arquivo `.env` na raiz com as credenciais do seu app no [Back4App](https://www.back4app.com/) (a classe usada é `Tarefa`, com o campo `titulo`):
+ 
+```env
+VITE_APP_ID=seu_application_id
+VITE_REST_KEY=sua_rest_api_key
+```
+ 
+Depois, inicie o servidor de desenvolvimento:
+ 
+```bash
+npm run dev
+```
+ 
+Abra o endereço que aparecer no terminal (geralmente `http://localhost:5173`).
+ 
+Outros comandos: `npm run build` (build de produção), `npm run preview` (testar o build) e `npm run lint`.
+ 
